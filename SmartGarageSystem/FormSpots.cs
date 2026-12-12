@@ -20,6 +20,7 @@ namespace SmartGarageSystem
         public FormSpots()
         {
             InitializeComponent();
+
             BuildSpotsUI();
             LoadInitialSpots();
         }

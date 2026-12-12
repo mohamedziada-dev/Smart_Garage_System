@@ -71,9 +71,14 @@ namespace SmartGarageSystem
             btnOpenCalc = CreateButton("Subscription Calculator", new Point(260, 135), new Size(200, 55), 10, FontStyle.Bold, btnOpenCalc_Click);
             btnExitApp = CreateButton("Exit System", new Point(350, 225), new Size(110, 35), 9, FontStyle.Regular, mnuExit_Click);
 
+            //Background color application
+            Button btnBackground = CreateButton("Change Background", new Point( 35, 225), new Size(200, 35), 9, FontStyle.Regular, btnBackground_Click );
+
+
             this.Controls.AddRange(new Control[]
             {
-                lblWelcome, lblSubTitle, btnOpenSpots, btnOpenCalc, btnExitApp, menuStrip1, statusStrip1
+                lblWelcome ,lblSubTitle, 
+                btnOpenSpots, btnOpenCalc, btnExitApp, btnBackground,menuStrip1, statusStrip1
             });
         }
 
@@ -83,6 +88,11 @@ namespace SmartGarageSystem
             ToolStripMenuItem item = new ToolStripMenuItem(text);
             item.Click += handler;
             return item;
+        }
+
+        private void FormMain_Load(object sender, EventArgs e)
+        {
+
         }
 
         private Label CreateLabel(string text, Point loc, float size, FontStyle style, Color? color = null)
@@ -151,5 +161,13 @@ namespace SmartGarageSystem
         {
             Application.Exit();
         }
+
+        private void btnBackground_Click(object sender, EventArgs e)
+        {
+            ThemeManager.ChangeBackground(this);
+        }
+
+
+
     }
 }

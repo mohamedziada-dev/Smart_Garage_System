@@ -12,6 +12,12 @@ namespace SmartGarageSystem
         GroupBox grpPlan, grpExtras;
         RadioButton rdoHourly, rdoDaily, rdoWeekly, rdoMonthly;
         CheckBox chkWash, chkCovered, chkEvCharge;
+
+        private void FormCalculator_Load(object sender, EventArgs e)
+        {
+
+        }
+
         Button btnCalc, btnReset, btnBack;
 
         // Delegate لحساب تكلفة خدمة إضافية
@@ -20,6 +26,7 @@ namespace SmartGarageSystem
         public FormCalculator()
         {
             InitializeComponent();
+            
             BuildCalculatorUI();
         }
 
