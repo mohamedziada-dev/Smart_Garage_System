@@ -127,6 +127,11 @@ namespace SmartGarageSystem
             return new TextBox { Name = name, Location = loc, Size = new Size(width, 25) };
         }
 
+        private void FormSpots_Load(object sender, EventArgs e)
+        {
+
+        }
+
         private DateTimePicker CreateDatePicker(string name, Point loc, int width)
         {
             return new DateTimePicker

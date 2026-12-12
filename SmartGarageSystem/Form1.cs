@@ -1,4 +1,5 @@
-﻿using System;
+﻿//Mohamed elsayed updated 2024-06-10
+using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Windows.Forms;
@@ -67,6 +68,11 @@ namespace SmartGarageSystem
                 ForeColor = color ?? SystemColors.ControlText,
                 AutoSize = true
             };
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
         }
 
         private void AddInputRow(string labelText, int y, string txtName, out Label lbl, out TextBox txt, char? pwdChar = null)
