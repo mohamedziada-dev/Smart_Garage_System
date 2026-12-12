@@ -1,0 +1,13 @@
+<Solution>
+  <Project Path="Project_1/Project_1.csproj" />
+  <Project Path="Project_2/Project_2.csproj" Id="24160bfa-6ed6-4ef4-ab11-7dd30a38db38" />
+  <Project Path="Project_3/Project_3.csproj" Id="36e0944f-023d-4b0f-ad28-57f6dc75a816" />
+  <Project Path="Project_4/Project_4.csproj" Id="65079475-e00b-4add-8132-c2f6cb98e80d" />
+  <Project Path="Project_5/Project_5.csproj" Id="959fb7c9-e80e-4021-9106-99c378256263" />
+  <Project Path="Project_6/Project_6.csproj" Id="492de456-7ecb-43a3-a69f-ee6ec17ebd00" />
+  <Project Path="SmartGarageSystem/SmartGarageSystem.csproj" Id="e5ead83c-3304-46fa-9138-d50393f6a480" />
+  <Project Path="SupermarketPOS.BusinessLogic/SupermarketPOS.BusinessLogic.csproj" />
+  <Project Path="SupermarketPOS.DataAccess/SupermarketPOS.DataAccess.csproj" />
+  <Project Path="SupermarketPOS.Domain/SupermarketPOS.Domain.csproj" />
+  <Project Path="SupermarketPOS.WinForms/SupermarketPOS.WinForms.csproj" />
+</Solution>
